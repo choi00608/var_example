@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv_implement/
+venv/
+ENV/
+env/
+
+# macOS
+.DS_Store
+
+# Data & Checkpoints
+data/
+checkpoints/
+
+# Generated outputs
+output_images/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
